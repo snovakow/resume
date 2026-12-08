@@ -210,7 +210,7 @@ makeExperience(
 		'Shipped the frontend behind immersive productions for Meta and public broadcasters ARTE, ZDF, and BBC, and the internal training content AT&T authored on the platform',
 		'Developed the native iOS and tvOS clients, integrated FFmpeg encoding with Vimeo hosting, and ran video encoding for ARTE’s productions',
 		'Built audience analytics on a PHP and MySQL backend, shipped with the broadcaster productions, recording where viewers looked and rendering it as a heat map of attention',
-		'Mentored an intern, advised the other technical leads in their areas, and challenged platform design decisions with management',
+		'Mentored interns, advised the other technical leads in their areas, and challenged platform design decisions with management',
 
 		'Wrote the internal WebGL rendering library behind the web player, later migrating it to Three.js; the player is now the platform’s single frontend across desktop, mobile, and headset',
 		[
