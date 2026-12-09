@@ -148,10 +148,10 @@ const makeSkillLine = (title: string, description: string) => {
 addHeader('SUMMARY');
 addParagraph(`Software engineer with two decades of shipping across the stack — real-time 3D, VR and AR,
 	native macOS, iOS, and tvOS apps, web frontends, multiplayer and streaming, video pipelines, and research software.
-	Lead the frontend of a browser-native platform for interactive multimedia and guided 3D experiences, used by
-	ARTE, ZDF, BBC, and AT&T to ship their own work; a Meta collaboration won three 2021 WebXR Poly Awards. Designed and built the 3D anatomy teaching tools for the University of Calgary’s Cumming
-	School of Medicine. Fluent across domains, languages, and platforms, and now working agent-first with AI coding
-	tools; drawn to work that blends technical complexity with creative potential.`);
+	Lead the frontend of a browser-native 3D platform that has shipped work with Meta, ARTE, ZDF, BBC, and AT&T.
+	Led WebXR development of the Meta collaboration, which won three 2021 WebXR Poly Awards. Before that, built the
+	3D anatomy teaching tools for the University of Calgary’s Cumming School of Medicine. Now working agent-first
+	with AI coding tools, and drawn to work that blends technical complexity with creative potential.`);
 
 addHeader('SKILLS');
 content.appendChild(createListNode([
@@ -204,10 +204,15 @@ const embeddedLink = (start: string | null = null, title: string, end: string | 
 }
 makeExperience(
 	'Senior Developer, Frontend Lead',
-	embeddedLink(null, 'Liquid Cinema', ' — 2015 to Present', 'https://liquidcinemavr.com'),
+	embeddedLink(null, 'Liquid Cinema', ' — 2015 to Present', 'https://jackknifexr.com/about-us/'),
 	[
-		'A browser-native engine for interactive multimedia, combining real-time 3D, live video streaming, and multi-user sessions across flat screens and headsets',
-		'Shipped the frontend behind immersive productions for Meta and public broadcasters ARTE, ZDF, and BBC, and the internal training content AT&T authored on the platform',
+		embeddedLink(
+			null,
+			'JackknifeXR',
+			' is the company’s browser-native platform for authoring and publishing interactive 3D experiences, combining real-time 3D, live video streaming, and multi-user sessions',
+			'https://jackknifexr.com/'
+		),
+		'The platform delivered immersive productions for Meta and European public broadcasters ARTE, ZDF, and BBC, including interactive 360°, VR, and AR documentaries and films for web, mobile, and headset audiences, as well as the internal training content AT&T authored on it',
 		'Developed the native iOS and tvOS clients, integrated FFmpeg encoding with Vimeo hosting, and ran video encoding for ARTE’s productions',
 		'Built audience analytics on a PHP and MySQL backend, shipped with the broadcaster productions, recording where viewers looked and rendering it as a heat map of attention',
 		'Mentored interns, advised the other technical leads in their areas, and challenged platform design decisions with management',
