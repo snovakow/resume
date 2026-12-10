@@ -151,8 +151,8 @@ addParagraph(`Software engineer with two decades of shipping creative, technical
 	and research software. Lead the frontend of a browser-native 3D platform that delivered immersive work for Meta, ARTE,
 	ZDF, BBC, and AT&T. Led WebXR development of the Meta collaboration, which won three 2021 Polys WebXR Awards,
 	including Experience of the Year. Before that, designed and built the 3D anatomy teaching tools for the University of
-	Calgary’s Cumming School of Medicine. Now working agent-first
-	with AI coding tools, and drawn to work that blends technical complexity with creative potential.`);
+	Calgary’s Cumming School of Medicine. Now working agent-first with AI coding tools: a 70,000-line TypeScript port and a
+	fully agentic migration from WebGL to WebGPU.`);
 
 addHeader('SKILLS');
 content.appendChild(createListNode([
@@ -239,7 +239,7 @@ makeExperience(
 				'https://www.hhi.fraunhofer.de/en/departments/vca/technologies-and-solutions/mpeg-omaf.html'
 			),
 		],
-		'Developed the native iOS and tvOS clients, and integrated FFmpeg video encoding and Vimeo hosting',
+		'Developed the native iOS and tvOS clients, integrated FFmpeg video encoding and Vimeo hosting, and encoded video for broadcaster and in-house productions',
 		'Built audience analytics that shipped with the broadcaster productions, recording where viewers looked on a PHP and MySQL backend and rendering it as attention heat maps',
 
 		'Grew the platform into a collaborative, multi-user 3D environment, leading the frontend in a Conestoga College partnership from late 2022',
@@ -253,8 +253,7 @@ makeExperience(
 			'A phone, paired by QR scan, as the remote for slide-style navigation through a guided experience',
 		],
 
-		'Ported the 70,000-line web player to TypeScript with AI coding agents, reviewing and refactoring every module to modern standards and switching agents per file where one fell short',
-		'Currently building Blockly-based visual scripting for code-free interaction authoring; next, the frontend for AI-guided experiences that respond to a visitor’s questions, location, and actions',
+		'Ported the 70,000-line web player to TypeScript with AI coding agents, reviewing and refactoring every module to modern standards and switching agents per file where one fell short; now completing its fully agentic migration from WebGL to WebGPU',
 
 		'Mentored interns, advised the other technical leads in their areas, and advocated to management for platform design changes',
 	]
