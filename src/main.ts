@@ -265,7 +265,6 @@ makeExperience(
 	[
 		'Designed and built the 3D human anatomy teaching tools for the Cumming School of Medicine, funded by the Department of Undergraduate Medical Education',
 		'Built a full-stack pipeline (PHP, MySQL) around Zygote 3D human anatomy models, originally used in Google Body (now Zygote Body), powering multiple applications',
-		'Mentored summer students on the project team',
 		embeddedLink(
 			'Developed ',
 			'“Zygote 3D Anatomy Atlas & Dissection Lab”',
@@ -282,7 +281,7 @@ makeExperience(
 				link('https://www.youtube.com/watch?v=M0xubQ0_5Q0', 'Slice Tool'),
 			),
 		],
-		'Created “Atlas”, a 3D human anatomy web application provided to the school’s medical students',
+		'Created “Atlas”, a 3D human anatomy web application deployed to the school’s medical students',
 		[
 			embeddedLink(
 				null,
@@ -297,6 +296,7 @@ makeExperience(
 			', a Mac application for 3D anatomy slide presentations, adopted by a professor for a semester of teaching',
 			'https://lindsayvirtualhuman.com/?page_id=451'
 		),
+		'Mentored summer students on the project team',
 	]
 );
 makeExperience(
@@ -326,8 +326,8 @@ makeExperience(
 	),
 	[
 		'Web app that ranks NHL goal-scorer picks for the Tim Hortons Hockey Challenge from sportsbook implied probabilities',
-		'Built in React over several months as a deliberate way to learn the framework, developed agent-first with GitHub Copilot',
 		'Picks made with the app ranked in the top 0.38% of roughly 600,000 players in Challenge 6 of the 2025–26 season, and the top 1.33% in the playoffs',
+		'Built in React over several months as a deliberate way to learn the framework, developed agent-first with GitHub Copilot',
 	]
 );
 makeExperience(
@@ -339,7 +339,7 @@ makeExperience(
 		link('https://github.com/snovakow/sudoku', 'Source'),
 	),
 	[
-		'Puzzle generator and strategy explorer that grades each puzzle by the techniques its solution requires, across fifteen strategies from naked singles to Swordfish and Jellyfish',
+		'Puzzle generator and strategy explorer that grades each puzzle by the techniques its solution requires, across 15 strategies from naked singles to Swordfish and Jellyfish',
 		'Wrote the strategy-based solver behind it over many months, detecting each technique the way a person reasoning through the grid would find it',
 	]
 );
