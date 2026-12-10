@@ -146,11 +146,12 @@ const makeSkillLine = (title: string, description: string) => {
 }
 
 addHeader('SUMMARY');
-addParagraph(`Software engineer with two decades of shipping across the stack — real-time 3D, VR and AR,
-	native macOS, iOS, and tvOS apps, web frontends, multiplayer and streaming, video pipelines, and research software.
-	Lead the frontend of a browser-native 3D platform that has shipped work with Meta, ARTE, ZDF, BBC, and AT&T.
-	Led WebXR development of the Meta collaboration, which won three 2021 WebXR Poly Awards. Before that, built the
-	3D anatomy teaching tools for the University of Calgary’s Cumming School of Medicine. Now working agent-first
+addParagraph(`Software engineer with two decades of shipping creative, technically demanding work across the stack —
+	real-time 3D, VR and AR, native macOS, iOS, and tvOS apps, web frontends, multiplayer and streaming, video pipelines,
+	and research software. Lead the frontend of a browser-native 3D platform that delivered immersive work for Meta, ARTE,
+	ZDF, BBC, and AT&T. Led WebXR development of the Meta collaboration, which won three 2021 Polys WebXR Awards,
+	including Experience of the Year. Before that, designed and built the 3D anatomy teaching tools for the University of
+	Calgary’s Cumming School of Medicine. Now working agent-first
 	with AI coding tools, and drawn to work that blends technical complexity with creative potential.`);
 
 addHeader('SKILLS');
@@ -212,7 +213,6 @@ makeExperience(
 			' is the company’s browser-native platform for authoring and publishing interactive 3D experiences, combining real-time 3D, live video streaming, and multi-user sessions',
 			'https://jackknifexr.com/'
 		),
-		'Developed the native iOS and tvOS clients, integrated FFmpeg encoding with Vimeo hosting, and ran video encoding for ARTE’s productions',
 		'The platform delivered immersive productions for Meta and for European public broadcasters ARTE, ZDF, and BBC, whose interactive 360°, VR, and AR documentaries and films reached web, mobile, and headset audiences; AT&T used it to author internal training content',
 
 		embeddedLink(
@@ -239,6 +239,7 @@ makeExperience(
 				'https://www.hhi.fraunhofer.de/en/departments/vca/technologies-and-solutions/mpeg-omaf.html'
 			),
 		],
+		'Developed the native iOS and tvOS clients, integrated FFmpeg video encoding and Vimeo hosting',
 		'Built audience analytics that shipped with the broadcaster productions, recording where viewers looked on a PHP and MySQL backend and rendering it as attention heat maps',
 
 		'Grew the platform into a collaborative, multi-user 3D environment, leading the frontend in a Conestoga College partnership from late 2022',
