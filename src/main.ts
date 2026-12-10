@@ -215,9 +215,8 @@ makeExperience(
 		'The platform delivered immersive productions for Meta and European public broadcasters ARTE, ZDF, and BBC, including interactive 360°, VR, and AR documentaries and films for web, mobile, and headset audiences, as well as the internal training content AT&T authored on it',
 		'Developed the native iOS and tvOS clients, integrated FFmpeg encoding with Vimeo hosting, and ran video encoding for ARTE’s productions',
 		'Built audience analytics on a PHP and MySQL backend, shipped with the broadcaster productions, recording where viewers looked and rendering it as a heat map of attention',
-		'Mentored interns, advised the other technical leads in their areas, and challenged platform design decisions with management',
 
-		'Wrote the internal WebGL rendering library behind the web player, later migrating it to Three.js; the player is now the platform’s single frontend across desktop, mobile, and headset',
+		'Wrote the web player’s in-house WebGL rendering engine, later migrating it to Three.js; the player is now the platform’s single frontend across desktop, mobile, and headset',
 		[
 			'Real-time 3D scenes composited with interactive cinematic 360° and stereoscopic video',
 			'Virtual and augmented reality support built on the WebXR standard',
@@ -246,7 +245,7 @@ makeExperience(
 		'Grew the platform into a collaborative metaverse, a shared immersive 3D environment, leading the frontend in a Conestoga College partnership from late 2022',
 		[
 			'Guided sessions in which one presenter drives every participant through an environment or presentation, controlling what the group sees',
-			'Live presence and shared session state on Colyseus, turning the single-viewer player into a shared space',
+			'Live presence and shared state on Colyseus, turning the single-viewer player into a shared space',
 			'“Vavatars” — video-avatars streaming each participant’s live camera onto their 3D avatar for conferencing in virtual reality',
 			'Live video chat, messaging, screen sharing, and 3D line drawing to mark up the scene as the group talks',
 			'Video distribution moved from peer-to-peer WebRTC over PeerJS to Ant Media Server, targeted at and tested with sessions of 20 concurrent participants',
@@ -255,8 +254,9 @@ makeExperience(
 		],
 
 		'Ported the 70,000-line web player to TypeScript with AI coding agents, reviewing and refactoring every module to modern standards and switching agents per file where one fell short',
+		'Currently building Blockly-based visual scripting for code-free interaction authoring; next, the frontend for AI-guided experiences that respond to a visitor’s questions, location, and actions',
 
-		'Currently building Blockly-based visual scripting for code-free interaction authoring, and next the frontend for AI-guided experiences that respond to a visitor’s questions, location, and actions',
+		'Mentored interns, advised the other technical leads in their areas, and advocated to management for platform design changes',
 	]
 );
 makeExperience(
