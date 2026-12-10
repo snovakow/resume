@@ -216,6 +216,18 @@ makeExperience(
 		'Developed the native iOS and tvOS clients, integrated FFmpeg encoding with Vimeo hosting, and ran video encoding for ARTE’s productions',
 		'Built audience analytics on a PHP and MySQL backend, shipped with the broadcaster productions, recording where viewers looked and rendering it as a heat map of attention',
 
+		embeddedLink(
+			'Led WebXR development of ',
+			'“Magic of Flight”',
+			', an interactive educational experience built with Meta for the Quest headset',
+			'https://fly.fan/'
+		),
+		[
+			'Won three 2021 Polys WebXR Awards: Experience of the Year, Education Experience of the Year, and Video Experience of the Year',
+			'Featured on the Meta Quest Browser’s splash page and sustained around 1,000 visits a day',
+			'Sixteen episodes playable individually or as one continuous run, kept stable on Quest 2 by strict memory loading and unloading through a purpose-built episode transition sequence',
+		],
+
 		'Wrote the web player’s in-house WebGL rendering engine, later migrating it to Three.js; the player is now the platform’s single frontend across desktop, mobile, and headset',
 		[
 			'Real-time 3D scenes composited with interactive cinematic 360° and stereoscopic video',
@@ -229,20 +241,7 @@ makeExperience(
 			),
 		],
 
-
-		embeddedLink(
-			'Led WebXR development of ',
-			'“Magic of Flight”',
-			', an interactive educational experience built with Meta for the Quest headset',
-			'https://fly.fan/'
-		),
-		[
-			'Won three 2021 WebXR Poly Awards: Experience of the Year, Education Experience of the Year, and Video Experience of the Year',
-			'Featured on the Meta Quest browser’s splash page and sustained around 1,000 visits a day',
-			'Sixteen episodes playable individually or as one continuous run, kept stable on Quest 2 by strict memory loading and unloading through a purpose-built episode transition sequence',
-		],
-
-		'Grew the platform into a collaborative metaverse, a shared immersive 3D environment, leading the frontend in a Conestoga College partnership from late 2022',
+		'Grew the platform into a collaborative, multi-user 3D environment, leading the frontend in a Conestoga College partnership from late 2022',
 		[
 			'Guided sessions in which one presenter drives every participant through an environment or presentation, controlling what the group sees',
 			'Live presence and shared state on Colyseus, turning the single-viewer player into a shared space',
