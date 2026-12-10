@@ -248,9 +248,9 @@ makeExperience(
 			'Live presence and shared state on Colyseus, turning the single-viewer player into a shared space',
 			'“Vavatars” — video-avatars streaming each participant’s live camera onto their 3D avatar for conferencing in virtual reality',
 			'Live video chat, messaging, screen sharing, and 3D line drawing to mark up the scene as the group talks',
-			'Video distribution moved from peer-to-peer WebRTC over PeerJS to Ant Media Server, targeted at and tested with sessions of 20 concurrent participants',
+			'Video distribution re-architected from peer-to-peer WebRTC over PeerJS to Ant Media Server, built for and tested with sessions of 20 concurrent participants',
 			'Comment threads pinned to objects and places in the scene, for feedback during a session or after it',
-			'A phone as the presentation remote after a QR scan, for slide-style navigation through a guided experience',
+			'A phone, paired by QR scan, as the remote for slide-style navigation through a guided experience',
 		],
 
 		'Ported the 70,000-line web player to TypeScript with AI coding agents, reviewing and refactoring every module to modern standards and switching agents per file where one fell short',
