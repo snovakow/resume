@@ -212,9 +212,8 @@ makeExperience(
 			' is the company’s browser-native platform for authoring and publishing interactive 3D experiences, combining real-time 3D, live video streaming, and multi-user sessions',
 			'https://jackknifexr.com/'
 		),
-		'The platform delivered immersive productions for Meta and European public broadcasters ARTE, ZDF, and BBC, including interactive 360°, VR, and AR documentaries and films for web, mobile, and headset audiences, as well as the internal training content AT&T authored on it',
 		'Developed the native iOS and tvOS clients, integrated FFmpeg encoding with Vimeo hosting, and ran video encoding for ARTE’s productions',
-		'Built audience analytics on a PHP and MySQL backend, shipped with the broadcaster productions, recording where viewers looked and rendering it as a heat map of attention',
+		'The platform delivered immersive productions for Meta and for European public broadcasters ARTE, ZDF, and BBC, whose interactive 360°, VR, and AR documentaries and films reached web, mobile, and headset audiences; AT&T used it to author internal training content',
 
 		embeddedLink(
 			'Led WebXR development of ',
@@ -240,6 +239,7 @@ makeExperience(
 				'https://www.hhi.fraunhofer.de/en/departments/vca/technologies-and-solutions/mpeg-omaf.html'
 			),
 		],
+		'Built audience analytics that shipped with the broadcaster productions, recording where viewers looked on a PHP and MySQL backend and rendering it as attention heat maps',
 
 		'Grew the platform into a collaborative, multi-user 3D environment, leading the frontend in a Conestoga College partnership from late 2022',
 		[
