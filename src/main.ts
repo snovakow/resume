@@ -224,7 +224,7 @@ makeExperience(
 		[
 			'Won three 2021 Polys WebXR Awards: Experience of the Year, Education Experience of the Year, and Video Experience of the Year',
 			'Featured on the Meta Quest Browser’s splash page and sustained around 1,000 visits a day',
-			'Sixteen episodes playable individually or as one continuous run, kept stable on Quest 2 by strict memory loading and unloading through a purpose-built episode transition sequence',
+			'Sixteen episodes playable individually or as one continuous run; a purpose-built episode transition sequence kept the full run stable on Quest 2 through strict memory loading and unloading',
 		],
 
 		'Wrote the web player’s in-house WebGL rendering engine, later migrating it to Three.js; the player is now the platform’s single frontend across desktop, mobile, and headset',
@@ -239,7 +239,7 @@ makeExperience(
 				'https://www.hhi.fraunhofer.de/en/departments/vca/technologies-and-solutions/mpeg-omaf.html'
 			),
 		],
-		'Developed the native iOS and tvOS clients, integrated FFmpeg video encoding and Vimeo hosting',
+		'Developed the native iOS and tvOS clients, and integrated FFmpeg video encoding and Vimeo hosting',
 		'Built audience analytics that shipped with the broadcaster productions, recording where viewers looked on a PHP and MySQL backend and rendering it as attention heat maps',
 
 		'Grew the platform into a collaborative, multi-user 3D environment, leading the frontend in a Conestoga College partnership from late 2022',
@@ -247,7 +247,7 @@ makeExperience(
 			'Guided sessions in which one presenter drives every participant through an environment or presentation, controlling what the group sees',
 			'Live presence and shared state on Colyseus, turning the single-viewer player into a shared space',
 			'“Vavatars” — video-avatars streaming each participant’s live camera onto their 3D avatar for conferencing in virtual reality',
-			'Live video chat, messaging, screen sharing, and 3D line drawing to mark up the scene as the group talks',
+			'Live video chat, messaging, screen sharing, and 3D line drawing to mark up the scene',
 			'Video distribution re-architected from peer-to-peer WebRTC over PeerJS to Ant Media Server, built for and tested with sessions of 20 concurrent participants',
 			'Comment threads pinned to objects and places in the scene, for feedback during a session or after it',
 			'A phone, paired by QR scan, as the remote for slide-style navigation through a guided experience',
